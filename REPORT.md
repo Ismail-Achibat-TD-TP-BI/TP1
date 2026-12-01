@@ -27,6 +27,7 @@ Two honest limits of this source, stated here and on the dashboard itself, not h
 2. **Jooble pre-truncates its own snippet** to ~300 characters before this pipeline ever
    sees it. France Travail would have given the full posting text. This single fact
    explains most of what follows below.
+   
 
 `jobspy` (the manual's optional second source, Step 11b) was deliberately skipped:
 Jooble is already an officially authorized source, so there was no reason to take on
@@ -122,14 +123,22 @@ to the chart it belongs to — summarized here:
 
 `score_offer()`'s score stays the one fixed, documented KPI — but which offer I'd
 actually chase first also depends on things that formula never weighs at all: whether
-pay is stated up front, whether it's an alternance, whether prior experience is
-explicitly demanded. Rather than fold these into the "official" score (which would make
-it a moving target, and harder to defend as one formula), the dashboard adds a separate
-**client-side re-ranking tool**: four sliders (skill match / pay disclosed / alternance /
-no stated experience barrier), defaulting to 60/20/10/10, that recompute a personal
-score for all 30 real offers live, with zero server round-trip — it's the same
-`matches.json`, just re-sorted by a formula I control, saved only in this browser's
-local storage (never published, never shared between devices).
+pay is stated up front, whether the location is one I'd actually relocate for, whether
+prior experience is explicitly demanded. Rather than fold these into the "official"
+score (which would make it a moving target, and harder to defend as one formula), the
+dashboard adds a separate **client-side re-ranking tool**: four sliders (skill match /
+pay disclosed / preferred location / no stated experience barrier), defaulting to
+60/20/10/10, that recompute a personal score for all 30 real offers live, with zero
+server round-trip — it's the same `matches.json`, just re-sorted by a formula I
+control, saved only in this browser's local storage (never published, never shared
+between devices).
+
+The slider was originally "prefer alternance," but a real check of the data showed
+`is_apprenticeship` is `false` for all 30 offers — the slider existed but could never
+change a single ranking. Replaced it with **preferred location** (Paris / Île-de-France,
+the one area I'd actually move for), matched against the real `location` field each
+offer already has — a slider that now actually does something, using data that was
+already there.
 
 **Verified it actually re-ranks, not just redecorates**: with all weight forced onto
 "pay disclosed," the #1 result flips to the one real offer that actually states a

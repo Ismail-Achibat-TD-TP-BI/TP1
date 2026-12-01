@@ -69,14 +69,19 @@
   <div class="section-for">For: me, deciding which offer to actually prioritize right now</div>
   <p>The match <code>score</code> above is one fixed formula (skill coverage + my level). But which offer I'd
      actually chase first also depends on things that formula doesn't weigh at all — whether they state pay
-     up front, whether it's an alternance, whether they demand prior experience I don't have. These sliders
-     let me set how much each one matters <em>to me, right now</em>, and re-rank every real offer instantly —
-     nothing here is recomputed on the server, it's the same <code>matches.json</code> data, just re-sorted
-     by a personal formula I control. Saved in this browser only (not published, not shared between devices).</p>
+     up front, whether the location is one I'd actually move for, whether they demand prior experience I
+     don't have. These sliders let me set how much each one matters <em>to me, right now</em>, and re-rank
+     every real offer instantly — nothing here is recomputed on the server, it's the same
+     <code>matches.json</code> data, just re-sorted by a personal formula I control. Saved in this browser
+     only (not published, not shared between devices).</p>
+  <p style="font-size:0.85rem; color:#666;"><strong>Preferred location</strong> = Paris / Île-de-France
+     (Paris, La Défense, and nearby départements), the one area I'd actually relocate for. Dropped the
+     original "prefer alternance" slider: 0 of the 30 real offers are flagged as an alternance, so it never
+     changed a single ranking.</p>
   <div class="sliders" id="sliders">
     <div class="slider-row"><label for="wSkill">Skill match (the real score)</label><input type="range" id="wSkill" min="0" max="100" value="60"><span class="val" id="wSkillVal">60</span></div>
     <div class="slider-row"><label for="wComp">Pay stated up front</label><input type="range" id="wComp" min="0" max="100" value="20"><span class="val" id="wCompVal">20</span></div>
-    <div class="slider-row"><label for="wAppr">Prefer alternance</label><input type="range" id="wAppr" min="0" max="100" value="10"><span class="val" id="wApprVal">10</span></div>
+    <div class="slider-row"><label for="wLoc">Preferred location (Paris / Île-de-France)</label><input type="range" id="wLoc" min="0" max="100" value="10"><span class="val" id="wLocVal">10</span></div>
     <div class="slider-row"><label for="wExp">No stated experience barrier</label><input type="range" id="wExp" min="0" max="100" value="10"><span class="val" id="wExpVal">10</span></div>
   </div>
   <div id="rankTableArea"></div>
@@ -137,7 +142,12 @@ Promise.all([fetch('data/matches.json').then(r => r.json()), fetch('data/outcome
     });
 
     // --- Rank offers your way (client-side personalization, not a re-run of the KPI) ---
-    const SLIDER_IDS = ['wSkill', 'wComp', 'wAppr', 'wExp'];
+    const SLIDER_IDS = ['wSkill', 'wComp', 'wLoc', 'wExp'];
+    const PREFERRED_LOCATION_TERMS = ['paris', 'la défense', 'la defense', 'hauts-de-seine', 'île-de-france', 'ile-de-france'];
+    function isPreferredLocation(location) {
+      const loc = (location || '').toLowerCase();
+      return PREFERRED_LOCATION_TERMS.some(term => loc.includes(term));
+    }
     function loadSavedWeights() {
       try {
         const saved = JSON.parse(localStorage.getItem('tp1_rank_weights') || 'null');
@@ -156,31 +166,31 @@ Promise.all([fetch('data/matches.json').then(r => r.json()), fetch('data/outcome
         document.getElementById(id + 'Val').textContent = v;
       });
       saveWeights(w);
-      const total = w.wSkill + w.wComp + w.wAppr + w.wExp;
+      const total = w.wSkill + w.wComp + w.wLoc + w.wExp;
 
       const ranked = offers.map(o => {
         const hasComp = !!o.compensation_mentioned;
-        const isAppr = !!o.is_apprenticeship;
+        const isPreferredLoc = isPreferredLocation(o.location);
         const noExpBarrier = !o.experience_required;
         const personal = total > 0
-          ? (w.wSkill * o.score + w.wComp * (hasComp ? 1 : 0) + w.wAppr * (isAppr ? 1 : 0) + w.wExp * (noExpBarrier ? 1 : 0)) / total
+          ? (w.wSkill * o.score + w.wComp * (hasComp ? 1 : 0) + w.wLoc * (isPreferredLoc ? 1 : 0) + w.wExp * (noExpBarrier ? 1 : 0)) / total
           : 0;
-        return { o, personal, hasComp, isAppr, noExpBarrier };
+        return { o, personal, hasComp, isPreferredLoc, noExpBarrier };
       }).sort((a, b) => b.personal - a.personal);
 
       const rows = ranked.slice(0, 10).map(r => `
         <tr>
-          <td>${r.o.title}</td><td>${r.o.company || ''}</td>
+          <td>${r.o.title}</td><td>${r.o.company || ''}</td><td>${r.o.location || ''}</td>
           <td>${r.personal.toFixed(2)}</td><td>${r.o.score.toFixed(2)}</td>
           <td>
             <span class="badge ${r.hasComp ? 'yes' : 'no'}">pay ${r.hasComp ? '✓' : '—'}</span>
-            <span class="badge ${r.isAppr ? 'yes' : 'no'}">alternance ${r.isAppr ? '✓' : '—'}</span>
+            <span class="badge ${r.isPreferredLoc ? 'yes' : 'no'}">Paris/IDF ${r.isPreferredLoc ? '✓' : '—'}</span>
             <span class="badge ${r.noExpBarrier ? 'yes' : 'no'}">no exp. bar ${r.noExpBarrier ? '✓' : '—'}</span>
           </td>
         </tr>`).join('');
       document.getElementById('rankTableArea').innerHTML = `
         <table class="rank">
-          <thead><tr><th>Title</th><th>Company</th><th>My ranking</th><th>Match score</th><th>Criteria met</th></tr></thead>
+          <thead><tr><th>Title</th><th>Company</th><th>Location</th><th>My ranking</th><th>Match score</th><th>Criteria met</th></tr></thead>
           <tbody>${rows}</tbody>
         </table>`;
     }
