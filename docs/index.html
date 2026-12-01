@@ -28,6 +28,7 @@
   table.rank th { background: #f5f5f5; }
   .badge { display: inline-block; font-size: 0.7rem; padding: 0.05rem 0.4rem; border-radius: 4px; margin-right: 0.2rem; }
   .badge.yes { background: #e3f3e6; color: #2e8b46; }
+  .badge.mid { background: #fdf0dd; color: #c46e0a; }
   .badge.no { background: #f1f1f1; color: #999; }
 </style>
 </head>
@@ -74,14 +75,15 @@
      every real offer instantly — nothing here is recomputed on the server, it's the same
      <code>matches.json</code> data, just re-sorted by a personal formula I control. Saved in this browser
      only (not published, not shared between devices).</p>
-  <p style="font-size:0.85rem; color:#666;"><strong>Preferred location</strong> = Paris / Île-de-France
-     (Paris, La Défense, and nearby départements), the one area I'd actually relocate for. Dropped the
+  <p style="font-size:0.85rem; color:#666;"><strong>Preferred location</strong> is ranked, not binary: <strong>Le Mans</strong>
+     (home turf, first choice) scores full weight, <strong>Paris / Île-de-France</strong> (Paris, La Défense,
+     and nearby départements, second choice) scores partial weight, anywhere else scores zero. Dropped the
      original "prefer alternance" slider: 0 of the 30 real offers are flagged as an alternance, so it never
      changed a single ranking.</p>
   <div class="sliders" id="sliders">
     <div class="slider-row"><label for="wSkill">Skill match (the real score)</label><input type="range" id="wSkill" min="0" max="100" value="60"><span class="val" id="wSkillVal">60</span></div>
     <div class="slider-row"><label for="wComp">Pay stated up front</label><input type="range" id="wComp" min="0" max="100" value="20"><span class="val" id="wCompVal">20</span></div>
-    <div class="slider-row"><label for="wLoc">Preferred location (Paris / Île-de-France)</label><input type="range" id="wLoc" min="0" max="100" value="10"><span class="val" id="wLocVal">10</span></div>
+    <div class="slider-row"><label for="wLoc">Preferred location (Le Mans &gt; Paris/IDF)</label><input type="range" id="wLoc" min="0" max="100" value="10"><span class="val" id="wLocVal">10</span></div>
     <div class="slider-row"><label for="wExp">No stated experience barrier</label><input type="range" id="wExp" min="0" max="100" value="10"><span class="val" id="wExpVal">10</span></div>
   </div>
   <div id="rankTableArea"></div>
@@ -143,10 +145,16 @@ Promise.all([fetch('data/matches.json').then(r => r.json()), fetch('data/outcome
 
     // --- Rank offers your way (client-side personalization, not a re-run of the KPI) ---
     const SLIDER_IDS = ['wSkill', 'wComp', 'wLoc', 'wExp'];
-    const PREFERRED_LOCATION_TERMS = ['paris', 'la défense', 'la defense', 'hauts-de-seine', 'île-de-france', 'ile-de-france'];
-    function isPreferredLocation(location) {
+    // Ranked, not binary: Le Mans is first choice (home turf), Paris/IDF is second choice.
+    const LE_MANS_TERMS = ['le mans', 'sarthe', '72000', '72100'];
+    const PARIS_IDF_TERMS = ['paris', 'la défense', 'la defense', 'hauts-de-seine', 'île-de-france', 'ile-de-france',
+      'val-d\'oise', 'seine-et-marne', 'yvelines', 'essonne', 'val-de-marne', 'seine-saint-denis'];
+    const PARIS_IDF_WEIGHT = 0.6; // second choice: scores less than a full Le Mans match
+    function locationScore(location) {
       const loc = (location || '').toLowerCase();
-      return PREFERRED_LOCATION_TERMS.some(term => loc.includes(term));
+      if (LE_MANS_TERMS.some(term => loc.includes(term))) return 1.0;
+      if (PARIS_IDF_TERMS.some(term => loc.includes(term))) return PARIS_IDF_WEIGHT;
+      return 0.0;
     }
     function loadSavedWeights() {
       try {
@@ -170,12 +178,12 @@ Promise.all([fetch('data/matches.json').then(r => r.json()), fetch('data/outcome
 
       const ranked = offers.map(o => {
         const hasComp = !!o.compensation_mentioned;
-        const isPreferredLoc = isPreferredLocation(o.location);
+        const locScore = locationScore(o.location);
         const noExpBarrier = !o.experience_required;
         const personal = total > 0
-          ? (w.wSkill * o.score + w.wComp * (hasComp ? 1 : 0) + w.wLoc * (isPreferredLoc ? 1 : 0) + w.wExp * (noExpBarrier ? 1 : 0)) / total
+          ? (w.wSkill * o.score + w.wComp * (hasComp ? 1 : 0) + w.wLoc * locScore + w.wExp * (noExpBarrier ? 1 : 0)) / total
           : 0;
-        return { o, personal, hasComp, isPreferredLoc, noExpBarrier };
+        return { o, personal, hasComp, locScore, noExpBarrier };
       }).sort((a, b) => b.personal - a.personal);
 
       const rows = ranked.slice(0, 10).map(r => `
@@ -184,7 +192,7 @@ Promise.all([fetch('data/matches.json').then(r => r.json()), fetch('data/outcome
           <td>${r.personal.toFixed(2)}</td><td>${r.o.score.toFixed(2)}</td>
           <td>
             <span class="badge ${r.hasComp ? 'yes' : 'no'}">pay ${r.hasComp ? '✓' : '—'}</span>
-            <span class="badge ${r.isPreferredLoc ? 'yes' : 'no'}">Paris/IDF ${r.isPreferredLoc ? '✓' : '—'}</span>
+            <span class="badge ${r.locScore === 1 ? 'yes' : (r.locScore > 0 ? 'mid' : 'no')}">${r.locScore === 1 ? 'Le Mans ✓' : (r.locScore > 0 ? 'Paris/IDF ✓' : 'location —')}</span>
             <span class="badge ${r.noExpBarrier ? 'yes' : 'no'}">no exp. bar ${r.noExpBarrier ? '✓' : '—'}</span>
           </td>
         </tr>`).join('');

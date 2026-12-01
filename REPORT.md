@@ -135,10 +135,14 @@ between devices).
 
 The slider was originally "prefer alternance," but a real check of the data showed
 `is_apprenticeship` is `false` for all 30 offers — the slider existed but could never
-change a single ranking. Replaced it with **preferred location** (Paris / Île-de-France,
-the one area I'd actually move for), matched against the real `location` field each
-offer already has — a slider that now actually does something, using data that was
-already there.
+change a single ranking. Replaced it with **preferred location**, matched against the
+real `location` field each offer already has — a slider that now actually does
+something, using data that was already there. It's ranked, not binary: **Le Mans**
+(home turf, first choice) scores full weight, **Paris / Île-de-France** (second choice)
+scores partial weight (0.6), anywhere else scores zero. None of the 30 real offers are
+currently in Le Mans/Sarthe, so right now this tier only matters if a future fetch
+brings one in — but the tiering is real and the Paris/IDF tier already changes
+rankings today.
 
 **Verified it actually re-ranks, not just redecorates**: with all weight forced onto
 "pay disclosed," the #1 result flips to the one real offer that actually states a
