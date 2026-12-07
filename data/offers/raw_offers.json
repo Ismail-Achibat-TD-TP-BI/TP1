@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-30T20:07:28Z",
+  "fetched_at": "2026-12-07T20:40:54Z",
   "search_params": {
     "keywords": "stage informatique",
     "location": "France"
   },
-  "total_count_reported": 45245,
+  "total_count_reported": 52856,
   "offers": [
     {
       "title": "STAGE - Ingénieur Développement et amélioration d'outil - F/H",
@@ -55,18 +55,6 @@
       "id": 1562991044941146046
     },
     {
-      "title": "STAGE - Ingénieur Fullstack Mobile & Réseau - F/H",
-      "location": "Meudon, Hauts-de-Seine",
-      "snippet": "...profil: \r\n\r\n Vous étudiez en Bac+4 (ou plus) en  école d'ingénieur informatique ou télécoms, avec une spécialisation en développement Fullstack, Réseaux ou Développement Mobile  et recherchez un  stage de 4 à 6 mois ?\r\n Vous maîtrisez le développement mobile  , et plus...",
-      "salary": "",
-      "source": "myworkdayjobs.com",
-      "type": "Temps plein",
-      "link": "https://fr.jooble.org/jdp/1419742013452616164",
-      "company": "Thales DIS France SAS",
-      "updated": "2026-11-04T00:00:00.0000000",
-      "id": 1419742013452616164
-    },
-    {
       "title": "Stage - Développeur/se Java - BL Région - Montpellier",
       "location": "Montpellier",
       "snippet": "...prévisionnelle :  entre janvier et avril 2027. \r\n Les apports du stage : \r\n~ Acquérir des compétences techniques avec nos experts....  ...feront la différence !\r\n Étudiant/e en école d'Ingénieurs, Master informatique ou formation équivalente, vous êtes à la recherche d'un stage...",
@@ -79,18 +67,6 @@
       "id": 5736667491709394452
     },
     {
-      "title": "Développeuse / Développeur Java - Stage",
-      "location": "Alpes-Maritimes (06)",
-      "snippet": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.  L'entreprise  Capgemini...",
-      "salary": "19k € a 21k €/an",
-      "source": "talents-handicap.com",
-      "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/111559105271104475",
-      "company": "Capgemini",
-      "updated": "2026-11-04T08:38:17.8200000",
-      "id": 111559105271104475
-    },
-    {
       "title": "Développeur UX",
       "location": "Troyes, Aube",
       "snippet": "...Assistance lors des phases de tests unitaires et d’intégration afin de garantir la qualité et la performance des interfaces Informations Stage d’1 mois non rémunéré Travail à distance possible Ambiance bienveillante et projet humain en développement Possibilité de participer...",
@@ -99,7 +75,7 @@
       "type": "Stage",
       "link": "https://fr.jooble.org/desc/-3689986712882933286",
       "company": "Univers de Laure",
-      "updated": "2026-11-30T00:00:00.0000000",
+      "updated": "2026-12-07T00:00:00.0000000",
       "id": -3689986712882933286
     },
     {
@@ -115,18 +91,6 @@
       "id": 5078068555179717199
     },
     {
-      "title": "Développeuse / Développeur Java - Stage",
-      "location": "Bouches-du-Rhône (13)",
-      "snippet": "...un de nos forums.  L'entreprise  Capgemini  recherche actuellement des profils : \r\n \r\n    En tant que stagiaire en développement informatique, vos principales missions seront les suivantes :  \r\n  \r\n Construction d’applications performantes, évolutives et scalables....",
-      "salary": "19k € a 21k €/an",
-      "source": "talents-handicap.com",
-      "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/3074231164995370101",
-      "company": "Capgemini",
-      "updated": "2026-11-04T08:38:17.9300000",
-      "id": 3074231164995370101
-    },
-    {
       "title": "Stage - Développeur RPA UI Path H/F",
       "location": "Paris 15e",
       "snippet": "...Compétences recherchées  Algorithmie / Processus / Tests / Logs / IA / Rigueur / Sens de l’écoute / Force de proposition  Outils informatiques  UI Path / SharePoint / Langages de programmation (Python, VBA, SQL, etc.) / Automatisations no-code (Make, Zapier, etc.)...",
@@ -135,104 +99,32 @@
       "type": "",
       "link": "https://fr.jooble.org/jdp/-3703742982869717362",
       "company": "Amundi",
-      "updated": "2026-11-16T00:00:00.0000000",
+      "updated": "2026-11-14T00:00:00.0000000",
       "id": -3703742982869717362
     },
     {
-      "title": "Développeur d'outils de pilotage Power Platform (F/H) - stage",
-      "location": "Nanterre, 92000",
-      "snippet": "...VOTRE RÔLE ET VOS MISSIONS \r\n Dans le cadre de sa campagne de stage, AXA France recherche un   Développeur d'outils de pilotage Power...  ...PROFIL \r\n Vous êtes étudiant en  Master 1 ou Master 2 en informatique, data, systèmes d'information ou transformation digitale  et vous...",
-      "salary": "880 € a 1 949 €",
-      "source": "dogfinance.com",
-      "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/-5006115577314185529",
-      "company": "AXA",
-      "updated": "2026-11-26T19:40:13.9170000",
-      "id": -5006115577314185529
-    },
-    {
-      "title": "Stage - Développeur Logiciel Embarqué (H/F)",
-      "location": "Cluses, Haute-Savoie",
-      "snippet": "...spécialisé(e) en développement logiciel, systèmes embarqués ou informatique industrielle. \r\n Connaissances de base en programmation C/C++....  ...supplémentaires \r\n\r\n Localisation : Cluses, France \r\n Durée : stage de 4 à 6 mois \r\n Démarrage : Mars 2027\r\n La protection des...",
+      "title": "GALAXION SALT - LYON - STAGIAIRE INGENIEUR DEVELOPPEMENT",
+      "location": "Rhône (69)",
+      "snippet": "...ingés, 42/101, IUT, autodidactes). \n \n\n\nVous souhaitez évoluer au cœur de projets techniques à fort enjeu ? \nRejoignez ITSF pour un stage de 6 mois, à pourvoir dès début 2027. \nVous interviendrez auprès de l’opérateur Salt, opérateur télécom qui s’appuie sur des systèmes...",
       "salary": "",
-      "source": "smartrecruiters.com",
+      "source": "capcampus.com",
       "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/230529856794786167",
-      "company": "SOMFY Group",
-      "updated": "2026-11-02T16:45:30.3855594+00:00",
-      "id": 230529856794786167
+      "link": "https://fr.jooble.org/jdp/-2702189186437721115",
+      "company": "IT Solutions Factory",
+      "updated": "2026-10-29T00:00:00.0000000",
+      "id": -2702189186437721115
     },
     {
-      "title": "Développeuse / Développeur Cloud - Stage",
-      "location": "Hauts-de-Seine (92)",
-      "snippet": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.  L'entreprise  Capgemini...",
-      "salary": "19k € a 21k €/an",
-      "source": "talents-handicap.com",
-      "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/-8638158692692051480",
-      "company": "Capgemini",
-      "updated": "2026-10-23T08:38:16.7730000",
-      "id": -8638158692692051480
-    },
-    {
-      "title": "Stage Développeur Unity application smartphone",
-      "location": "Bordeaux",
-      "snippet": "Internship Description \r\nRecruitment for this position is now closed.",
-      "salary": "",
-      "source": "emploi.afjv.com",
-      "type": "",
-      "link": "https://fr.jooble.org/jdp/-5726846654920221300",
-      "company": "Université de Bordeaux",
-      "updated": "2026-09-21T00:00:00.0000000",
-      "id": -5726846654920221300
-    },
-    {
-      "title": "STAGE - Développeur/euse Full Stack - Java /Angular F/H",
-      "location": "Aude (11)",
-      "snippet": "...horizon moyen terme. \r\n \r\n Vous participerez tout au long de votre stage à :   \r\n \r\n Développer des fonctionnalités indispensables à...  ...préparez actuellement un diplôme d’ingénierie ou un master informatique (Bac +5), et vous recherchez  un stage de fin d’études  dans le...",
-      "salary": "1 230 € a 1 682 €",
-      "source": "talents-handicap.com",
-      "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/4801446580617551997",
-      "company": "EDF",
-      "updated": "2026-07-03T00:00:00.0000000",
-      "id": 4801446580617551997
-    },
-    {
-      "title": "STAGE - Ingénieur développement PSIRT & MCS - F/H",
-      "location": "Rungis, Val-de-Marne",
-      "snippet": "...profil : \r\n \r\n Vous préparez un BAC+4/5 (école d'ingénieur, commerce ou université) avec une spécialisation en informatique / cybersécurité et recherchez un stage de 6 mois ?\r\n Vous avez des compétences en développement Java, ViewJS et Python ?\r\n Vous avez une bonne...",
-      "salary": "",
-      "source": "myworkdayjobs.com",
-      "type": "Temps plein",
-      "link": "https://fr.jooble.org/jdp/4714171173004738166",
-      "company": "Thales Las France Sas",
-      "updated": "2026-10-15T00:00:00.0000000",
-      "id": 4714171173004738166
-    },
-    {
-      "title": "Développeur java (F/H) - stage",
-      "location": "France",
-      "snippet": "...VOTRE RÔLE ET VOS MISSIONS \r\n Dans le cadre de sa campagne de stage, AXA France recherche un Développeur java (F/H) en stage. \r\n En tant que Software Engineer EIP, vous intégrerez une équipe qui travaille sur la gestion des services utiles pour notre CRM Saleforce, outil...",
-      "salary": "880 € a 1 949 €",
-      "source": "dogfinance.com",
-      "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/-6313960061844015158",
-      "company": "AXA",
-      "updated": "2026-11-14T19:40:32.8400000",
-      "id": -6313960061844015158
-    },
-    {
-      "title": "CS27 Bac+5 - Stage Ingénieur développement SW IHM (H/F)",
+      "title": "STAGE - Ingénieur Développement de code par IA - F/H",
       "location": "Toulouse",
-      "snippet": "...plateformes et exigences de performance élevées. \r\n L'objectif du stage est de concevoir et développer un moteur d'animations léger et...  ...(e) en dernière année d'école d'ingénieur ou Master 2 en informatique, logiciel embarqué ou équivalent. \r\n Connaissances en développement...",
+      "snippet": "...solutions de cyberdéfense souveraines pour faire face aux menaces informatiques croissantes et nos activités de services numériques permettant...  ...dans leur transformation numérique sécurisée. \r\n\r\n Ce stage vise à analyser automatiquement un code source complet via IA,...",
       "salary": "",
       "source": "myworkdayjobs.com",
       "type": "Temps plein",
-      "link": "https://fr.jooble.org/jdp/-1669567948192049429",
-      "company": "AMPERE SOFTWARE TECHNOLOGY",
-      "updated": "2026-09-22T00:00:00.0000000",
-      "id": -1669567948192049429
+      "link": "https://fr.jooble.org/jdp/-3164340411370592881",
+      "company": "Thales Services Numériques Sas",
+      "updated": "2026-10-12T00:00:00.0000000",
+      "id": -3164340411370592881
     },
     {
       "title": "Stage - Technicien - Développeur Web - (H/F)",
@@ -247,16 +139,76 @@
       "id": 2612644389962779510
     },
     {
-      "title": "Stage - Ingénieur(e) DevOps - Toulon",
-      "location": "Var (83)",
-      "snippet": "...Votre rôle et vos missions : \r\n Vous intervenez sur un projet informatique à forts enjeux pour un acteur majeur du domaine naval. Au sein...  ...de développement et de déploiement. \r\n Dans le cadre de votre stage, vous êtes accueilli/e dans les locaux Sopra Steria au sein d'...",
+      "title": "Stagiaire Développeur ERP Microsoft Dynamics 365 F&O",
+      "location": "Lyon",
+      "snippet": "...envergures pour développer des solutions innovantes et de haute qualité qui façonnent l'avenir de l'IT. \r\n Vos missions : \r\n L’objectif du stage est de découvrir progressivement l’ensemble du métier de développeur ERP et de devenir autonome sur l’écosystème Microsoft Dynamics...",
       "salary": "",
+      "source": "myworkdayjobs.com",
+      "type": "Temps plein",
+      "link": "https://fr.jooble.org/jdp/6584532575538915054",
+      "company": "Avanade France SAS Company",
+      "updated": "2026-11-11T00:00:00.0000000",
+      "id": 6584532575538915054
+    },
+    {
+      "title": "CS27 Bac+5 - Stage Ingénieur développement SW IHM (H/F)",
+      "location": "Toulouse",
+      "snippet": "...plateformes et exigences de performance élevées. \r\n L'objectif du stage est de concevoir et développer un moteur d'animations léger et...  ...(e) en dernière année d'école d'ingénieur ou Master 2 en informatique, logiciel embarqué ou équivalent. \r\n Connaissances en développement...",
+      "salary": "",
+      "source": "myworkdayjobs.com",
+      "type": "Temps plein",
+      "link": "https://fr.jooble.org/jdp/-1669567948192049429",
+      "company": "AMPERE SOFTWARE TECHNOLOGY",
+      "updated": "2026-09-22T00:00:00.0000000",
+      "id": -1669567948192049429
+    },
+    {
+      "title": "Développeuse / Développeur Cloud - Stage",
+      "location": "Hauts-de-Seine (92)",
+      "snippet": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.  L'entreprise  Capgemini...",
+      "salary": "19k € a 21k €/an",
       "source": "talents-handicap.com",
       "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/-5568547589875586183",
-      "company": "Sopra Steria",
-      "updated": "2026-11-24T22:38:17.7892428+00:00",
-      "id": -5568547589875586183
+      "link": "https://fr.jooble.org/jdp/-8638158692692051480",
+      "company": "Capgemini",
+      "updated": "2026-10-23T08:38:16.7730000",
+      "id": -8638158692692051480
+    },
+    {
+      "title": "Développeur java (F/H) - stage",
+      "location": "France",
+      "snippet": "...VOTRE RÔLE ET VOS MISSIONS \r\n Dans le cadre de sa campagne de stage, AXA France recherche un Développeur java (F/H) en stage. \r\n En tant que Software Engineer EIP, vous intégrerez une équipe qui travaille sur la gestion des services utiles pour notre CRM Saleforce, outil...",
+      "salary": "880 € a 1 949 €",
+      "source": "dogfinance.com",
+      "type": "Stage",
+      "link": "https://fr.jooble.org/jdp/-6313960061844015158",
+      "company": "AXA",
+      "updated": "2026-11-14T19:40:32.8400000",
+      "id": -6313960061844015158
+    },
+    {
+      "title": "Stage Software Engineer (H/F) - Lille",
+      "location": "Lille",
+      "snippet": "➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. \r\n \r\n➡️ Tu passeras ensuite 4 mois en...",
+      "salary": "",
+      "source": "pmejob.fr",
+      "type": "Stage",
+      "link": "https://fr.jooble.org/desc/1449578814729649707",
+      "company": "IPPON Technologies",
+      "updated": "2026-12-07T00:00:00.0000000",
+      "id": 1449578814729649707
+    },
+    {
+      "title": "Développeur d'outils de pilotage Power Platform (F/H) - stage",
+      "location": "Nanterre, 92000",
+      "snippet": "...VOTRE RÔLE ET VOS MISSIONS \r\n Dans le cadre de sa campagne de stage, AXA France recherche un   Développeur d'outils de pilotage Power...  ...PROFIL \r\n Vous êtes étudiant en  Master 1 ou Master 2 en informatique, data, systèmes d'information ou transformation digitale  et vous...",
+      "salary": "880 € a 1 949 €",
+      "source": "dogfinance.com",
+      "type": "Stage",
+      "link": "https://fr.jooble.org/jdp/-5006115577314185529",
+      "company": "AXA",
+      "updated": "2026-11-26T19:40:13.9170000",
+      "id": -5006115577314185529
     },
     {
       "title": "Stage - Développeur/euse Java - Aix-en-Provence",
@@ -271,15 +223,16 @@
       "id": 9174036244610443482
     },
     {
-      "title": "STAGE CONCEPTEUR-TRICE/DÉVELOPPEUR-SE F/H H/F",
-      "location": "Nice",
-      "snippet": "...intégré à l'outil conçu par le CSTB pour la SNCF. \r\nObjectif du stage \r\nL'objectif est de concevoir et de développer un prototype d'...  ...ou en Master, spécialisé(e) en intelligence artificielle, informatique, data science ou dans un domaine équivalent. \r\nCompétences techniques...",
+      "title": "Stage Développeur Unity application smartphone",
+      "location": "Bordeaux",
+      "snippet": "Internship Description \r\nRecruitment for this position is now closed.",
       "salary": "",
-      "source": "studyrama-emploi.com",
+      "source": "emploi.afjv.com",
       "type": "",
-      "link": "https://fr.jooble.org/jdp/-7665996774763916221",
-      "updated": "2026-01-01T00:00:00.0000000",
-      "id": -7665996774763916221
+      "link": "https://fr.jooble.org/jdp/-5726846654920221300",
+      "company": "Université de Bordeaux",
+      "updated": "2026-09-21T00:00:00.0000000",
+      "id": -5726846654920221300
     },
     {
       "title": "STAGE - Ingénieur Développement Logiciel - F/H",
@@ -294,9 +247,57 @@
       "id": -4348774503705771515
     },
     {
+      "title": "Stage - AI Developer (F/H)",
+      "location": "Blois, Loir-et-Cher",
+      "snippet": "As a GenAI intern in Blois, you will gather team tooling needs, identify quick-win use cases, design agents with the internal tooling, and support teams in adopting generative AI tools.\n\nSkills: GenAI, AI agents, GitHub Copilot, Java, Jakarta EE, REST APIs, CI/CD, Docker...",
+      "salary": "",
+      "source": "neuralroles.com",
+      "type": "",
+      "link": "https://fr.jooble.org/jdp/5058411726928658260",
+      "company": "Worldline",
+      "updated": "2026-12-06T16:14:05.3906803+00:00",
+      "id": 5058411726928658260
+    },
+    {
+      "title": "Stage - Ingénieur(e) DevOps - Toulon",
+      "location": "Var (83)",
+      "snippet": "...Votre rôle et vos missions : \r\n Vous intervenez sur un projet informatique à forts enjeux pour un acteur majeur du domaine naval. Au sein...  ...de développement et de déploiement. \r\n Dans le cadre de votre stage, vous êtes accueilli/e dans les locaux Sopra Steria au sein d'...",
+      "salary": "",
+      "source": "talents-handicap.com",
+      "type": "Stage",
+      "link": "https://fr.jooble.org/jdp/-5568547589875586183",
+      "company": "Sopra Steria",
+      "updated": "2026-11-24T22:38:17.7892428+00:00",
+      "id": -5568547589875586183
+    },
+    {
+      "title": "STAGE - Ingénieur logiciel 3D appliqué au contrôle aérien - F/H",
+      "location": "Toulouse",
+      "snippet": "...un outil d’aide à l’analyse des trajectoires aériennes. \r\n Ce stage vous permettra de conduire un mini-projet de bout en bout, depuis...  ...?\r\n \r\n Vous préparez un diplôme de niveau  Bac+5 en informatique, génie logiciel ou équivalent, et vous avez des connaissances...",
+      "salary": "",
+      "source": "myworkdayjobs.com",
+      "type": "Temps plein",
+      "link": "https://fr.jooble.org/jdp/4394117051255139607",
+      "company": "Thales Las France Sas",
+      "updated": "2026-10-26T00:00:00.0000000",
+      "id": 4394117051255139607
+    },
+    {
+      "title": "Développeur Python (H/F)",
+      "location": "Paris",
+      "snippet": "...utilisateurs internes dans la prise en main des outils. \r\n Ce stage offre une exposition complète aux problématiques de calcul de...  ...ou formation universitaire (Bac +5) avec une spécialisation en informatique, finance quantitative ou data engineering ; \r\n Bonne maîtrise...",
+      "salary": "",
+      "source": "lesjeudis.com",
+      "type": "Stage",
+      "link": "https://fr.jooble.org/jdp/-5903923484259579044",
+      "company": "Méritis",
+      "updated": "2026-12-01T10:17:01.1500000",
+      "id": -5903923484259579044
+    },
+    {
       "title": "Stage - Développeur fullstack H/F",
       "location": "Cesson-Sévigné, Ille-et-Vilaine",
-      "snippet": "...développement : développement assisté par l’IA. \r\n1er sujet de stage : \r\n Contexte et objectif  : Afin de faire évoluer un...  ...distribué \r\nVotre profil:\n Profil recherché : \r\n Étudiant(e) en informatique (Bac+4/5) avec de bonnes bases en programmation, souhaitant s'...",
+      "snippet": "...développement : développement assisté par l’IA. \r\n1er sujet de stage : \r\n Contexte et objectif  : Afin de faire évoluer un...  ...définies. \r\nVotre profil:\n Profil recherché : \r\n Étudiant(e) en informatique (Bac+4/5) avec de bonnes bases en programmation, souhaitant s'...",
       "salary": "",
       "source": "icims.com",
       "type": "Stage",
@@ -306,64 +307,64 @@
       "id": -5751067230453811293
     },
     {
+      "title": "Quantitative Développeur (H/F)",
+      "location": "Paris",
+      "snippet": "...optimisation des ressources de financement et de liquidité.\n Le stage offre une opportunité unique d'évoluer au sein d'une équipe de...  ...de master universitaire (Bac +5) avec une spécialisation en informatique, mathématiques appliquées, finance quantitative ou ingénierie...",
+      "salary": "",
+      "source": "lesjeudis.com",
+      "type": "Stage",
+      "link": "https://fr.jooble.org/jdp/7569180211830288040",
+      "company": "Méritis",
+      "updated": "2026-12-01T10:17:01.1230000",
+      "id": 7569180211830288040
+    },
+    {
       "title": "Stage - Développeur(se) Full Stack Java - Aeroline - Toulouse",
-      "location": "Haute-Garonne (31)",
+      "location": "Toulouse",
       "snippet": "...process qualité Sopra Steria \r\n Travailler dans un environnement DevOps \r\n Participer au point d’équipe quotidien \r\n Les apports du stage : \r\n Comprendre le cycle de développement d'une application \r\n Comprendre les enjeux d'un projet et respecter ses engagements vis-à-...",
       "salary": "",
-      "source": "talents-handicap.com",
+      "source": "lesjeudis.com",
       "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/-5144495265779937597",
+      "link": "https://fr.jooble.org/jdp/4897628930769081827",
       "company": "Sopra Steria",
-      "updated": "2026-11-24T22:38:18.0396459+00:00",
-      "id": -5144495265779937597
+      "updated": "2026-12-01T10:16:45.5330000",
+      "id": 4897628930769081827
     },
     {
-      "title": "Développeur junior - h/f",
-      "location": "Reims",
-      "snippet": "...Claude Code, Copilot)\r\nProfil recherché :\n  Diplômé(e) d’une formation supérieure en informatique (Bac+5), vous justifiez d'une première expérience en développement web acquise lors d'un stage, d'une alternance ou d'un premier emploi. \r\n Nous recherchons avant tout une...",
+      "title": "STAGE - Développeur d'outils d'analyse de logs - F/H",
+      "location": "Cholet, Maine-et-Loire",
+      "snippet": "...Votre profil : \r\n Vous souhaitez mettre vos compétences en  informatique  au service de l'  automatisation  et de l'  analyse de données...  ...informatique  , de niveau  Bac+3 à Bac+4 , dans le cadre d'un  stage de 2 à 4 mois  , et vous avez des connaissances sur : \r\n•  Le...",
       "salary": "",
-      "source": "softy.pro",
+      "source": "myworkdayjobs.com",
       "type": "Temps plein",
-      "link": "https://fr.jooble.org/jdp/-4713117638719686369",
-      "company": "Akanea",
-      "updated": "2026-11-23T16:05:10.9253432+00:00",
-      "id": -4713117638719686369
+      "link": "https://fr.jooble.org/jdp/-3353897123351028387",
+      "company": "Thales SIX GTS France S.A.S.",
+      "updated": "2026-11-06T00:00:00.0000000",
+      "id": -3353897123351028387
     },
     {
-      "title": "Stage Informatique : Optimisation du temps de calcul de simulateurs de systèmes embarqués F/H",
-      "location": "Le Plessis-Robinson, Hauts-de-Seine",
-      "snippet": "...autoprotection embarqués au sein des aéronefs.\nObjectif de votre stage :\nAppliquer des techniques de HPC (OpenCL, CUDA, MPI, ...)...  ...d'un cycle Ingénieur ou équivalent avec une spécialisation en Informatique.\nVous possédez des connaissances en programmation et mathématiques...",
-      "salary": "",
-      "source": "aeroemploiformation.com",
+      "title": "Développeur Odoo H/F - Lille",
+      "location": "Lille",
+      "snippet": "...documentation afin de mieux comprendre les besoins. Tout au long de ton stage, tu seras accompagné(e) par un manager technique....  ...cycle universitaire, avec une spécialisation en développement informatique. \r\n Tu justifies d'une expérience en projet d'école ou lors d'...",
+      "salary": "3 000 €",
+      "source": "lesjeudis.com",
       "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/1807652493987281556",
-      "company": "MBDA France",
-      "updated": "2026-09-26T03:26:49.8570000",
-      "id": 1807652493987281556
+      "link": "https://fr.jooble.org/jdp/-7361334906420783721",
+      "company": "Smile Group",
+      "updated": "2026-12-01T10:16:52.0230000",
+      "id": -7361334906420783721
     },
     {
-      "title": "YTD - Stage PFE Développeur Software F/H",
-      "location": "Genas, Rhône",
-      "snippet": "...Télécoms et développez les réseaux de demain ! \r\n  Pendant votre stage vous serez au cœur du développement des infrastructures...  ...en cycle d’ingénieur, spécialisé en  sciences du numérique  ,  informatique  ,  réseaux de télécommunications  , vous recherchez un stage...",
+      "title": "Développeur IA Python / JavaScript",
+      "location": "Lille",
+      "snippet": "...accompagnement et des outils pour mener à bien vos missions \r\n Durée du stage : 4 mois. \r\n Rejoignez-nous pour faire grandir vos ambitions !...  ...et à l’international. \r\n \r\n Vous êtes étudiant en Bac+2/3 en informatique, développement logiciel, génie logiciel ou équivalent \r\n Vous...",
       "salary": "",
-      "source": "vinci.com",
-      "type": "",
-      "link": "https://fr.jooble.org/jdp/-5032666738510099280",
-      "company": "VINCI",
-      "updated": "2026-11-25T00:00:00.0000000",
-      "id": -5032666738510099280
-    },
-    {
-      "title": "Stage - Développeur : conception d’un orchestrateur multiprotocolaire H/F",
-      "location": "Cesson-Sévigné, Ille-et-Vilaine",
-      "snippet": "Votre rôle:\n Conception & implémentation d'un orchestrateur multiprotocolaire durci dans un contexte IoT \r\n Le stage s’inscrit dans la conception d’une brique logicielle autonome chargée de faire le lien entre différents systèmes orienté sûreté (bornes, lecteurs de badges...",
-      "salary": "",
-      "source": "icims.com",
+      "source": "dogfinance.com",
       "type": "Stage",
-      "link": "https://fr.jooble.org/jdp/9047185633972829679",
-      "company": "Orange SA",
-      "updated": "2026-11-16T00:00:00.0000000",
-      "id": 9047185633972829679
+      "link": "https://fr.jooble.org/jdp/-610169050960867977",
+      "company": "SG",
+      "updated": "2026-11-20T00:00:00.0000000",
+      "id": -610169050960867977
     }
   ]
 }
